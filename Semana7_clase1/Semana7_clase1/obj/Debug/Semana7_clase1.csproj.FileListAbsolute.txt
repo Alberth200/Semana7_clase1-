@@ -1,0 +1,8 @@
+C:\Users\UCLAB103\Downloads\Semana7_clase1\Semana7_clase1\obj\Debug\Semana7_clase1.csproj.AssemblyReference.cache
+C:\Users\UCLAB103\Downloads\Semana7_clase1\Semana7_clase1\obj\Debug\Semana7_clase1.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB103\Downloads\Semana7_clase1\Semana7_clase1\bin\Debug\Semana7_clase1.exe.config
+C:\Users\UCLAB103\Downloads\Semana7_clase1\Semana7_clase1\bin\Debug\Semana7_clase1.exe
+C:\Users\UCLAB103\Downloads\Semana7_clase1\Semana7_clase1\bin\Debug\Semana7_clase1.pdb
+C:\Users\UCLAB103\Downloads\Semana7_clase1\Semana7_clase1\obj\Debug\Semana7_clase1.exe
+C:\Users\UCLAB103\Downloads\Semana7_clase1\Semana7_clase1\obj\Debug\Semana7_clase1.pdb
+C:\Users\UCLAB103\Downloads\Semana7_clase1\Semana7_clase1\obj\Debug\Semana7_clase1.exe.config
